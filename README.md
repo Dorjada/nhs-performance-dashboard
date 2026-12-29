@@ -10,7 +10,7 @@ An end-to-end data analytics project analysing NHS England operational performan
 [View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/dorjada.halili/viz/NHSEnglandOperationalPerformanceDashboardOct25-Mar26/NHSEnglandOperationalPerformanceDashboardOct2025Mar2026)
 
 ## Key Findings
-- **Trauma & Orthopaedic** has the largest waiting list at **5.1 million patients** — 38% larger than any other specialty
+- **Trauma & Orthopaedics** has the largest waiting list, with about **847,000 waits a month** on average, around 36% more than the next largest group
 - **No specialty** came close to the NHS 92% 18-week RTT target — best performer (Ophthalmology) reached only ~74%
 - **Every NHS region** is below the 95% A&E 4-hour target — regional performance ranges from ~75% to ~85%
 - The total waiting list declined slowly from **7.3M to 7.1M patients** between October 2025 and March 2026
